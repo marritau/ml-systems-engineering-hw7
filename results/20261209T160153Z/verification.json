@@ -1,0 +1,596 @@
+{
+  "run": "20261209T160153Z",
+  "protocol_version": 2,
+  "status": "verified",
+  "requests": 99,
+  "groups": 72,
+  "all_lengths_exact": true,
+  "prompts": {
+    "short": {
+      "tokens": 100,
+      "sha256": "86478464728a160b90d68f7c894602cc16fbbe53a972e75361efbe445f224822"
+    },
+    "long": {
+      "tokens": 3072,
+      "sha256": "b56190e80ee8b0040dae5e5bed46b00ca73d3ededc1cde3cf641d348e36e86de"
+    }
+  },
+  "launches_checked": [
+    {
+      "log": "llama-q4_k_m-baseline-1.log",
+      "sha256": "8f67101338a75c6b4d1d32b6e4f96b943079ea83177877ec66b0dfb00560d84a",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-baseline-2.log",
+      "sha256": "439f28a7ebb8b6c946ffbe92903bf3faaf26767d587aa2e2ad07d26182421203",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-baseline-3.log",
+      "sha256": "67ec11cf90fa3d2fc91574a026835df45d9cdb8347d2da7b9369550fed0871ba",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-cache-1.log",
+      "sha256": "256c72743c283dcb33d87b189618af902a9c49871bb7470e088284d02bc58db7",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-cache-2.log",
+      "sha256": "69877d37e80ab006aa1e45cdaa9206f0d93697125ea60c977a771e3e2454136a",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-cache-3.log",
+      "sha256": "9d196210e61c39004c8b85714145b0b6db7a7fecd7113fe3881b14737c99c6f9",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-long_input-1.log",
+      "sha256": "70e883a30c87f19243555d3c8dea7a08d029ee77341d70ce774ff4bfbf8ef8c5",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-long_input-2.log",
+      "sha256": "0c2fe0de762f37a53d3ba15934790c38e3f50303e8aad25fc421b6c25b278a95",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-long_input-3.log",
+      "sha256": "a14e979d3c595ca038012a76435917ed75c4f4e92912a072ef848b35e157435c",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-long_output-1.log",
+      "sha256": "30e4291280ccd5b03ee9e2f905913cbbf4d7624f45ff9b1b67257147f8b2b875",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-long_output-2.log",
+      "sha256": "712b31cdac5ee877333e529899631d13648b9403adcfd38f92466aec0b5f4b3d",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-long_output-3.log",
+      "sha256": "be67e3905caa659e0f97bbfd0ff928b96d22428e52554fe534b38a8910c34c94",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-parallel_2-1.log",
+      "sha256": "2925b3f44867a5cca56a3201fed460f4f3f5e8287bd8208e6120bc2beb9fd11d",
+      "parallel": 2,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 2",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-parallel_2-2.log",
+      "sha256": "fdf7f735075633ff3894eb19dda3f891e77ce5e0ebc427549043123734fbefec",
+      "parallel": 2,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 2",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-parallel_2-3.log",
+      "sha256": "ecc763cb3e1b1adb8d84a26ce1ac5ea841aedb64817fee04f493b0dd297e054e",
+      "parallel": 2,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 2",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-parallel_3-1.log",
+      "sha256": "1fad9b0e0922f9a900436aeac9e33fe220ffaf564dae9a85207f73e8d0c80ca6",
+      "parallel": 3,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 3",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-parallel_3-2.log",
+      "sha256": "7bb7a9a8655996dcc5dc62b485f2bf91f1d3c6d37394b19778961288a7cd14bd",
+      "parallel": 3,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 3",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q4_k_m-parallel_3-3.log",
+      "sha256": "414b3f44da1aa2c8888a896ca23c1c19d7abf1f1318d857473f9f04872c4d246",
+      "parallel": 3,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 3",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-baseline-1.log",
+      "sha256": "7b09d599489147bdda5cd23442da7c4e70803b6ba15676c8da34b564963f7ded",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-baseline-2.log",
+      "sha256": "fb8de581791fc0053740ffb2ff6d85526662f2f99b34d55317bb59629228d9d3",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-baseline-3.log",
+      "sha256": "25732c185e1193ba67b893d2ad43269b8cf661fdfc08cb7b8ffff44858ddb208",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-cache-1.log",
+      "sha256": "0a28d05ed45778b6f947bcb0286f0c16f844db0e99638631e40861bf4a4eb39e",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-cache-2.log",
+      "sha256": "37fad894c5b87b651231b1eefbce631ebc46a6126b359ffdecef17d387302940",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-cache-3.log",
+      "sha256": "beadf02fb1bc5c388099546ec129712c3e5c3d37ebac47b1f6d1e04cb967f7e3",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-long_input-1.log",
+      "sha256": "e0597fb999b1647d5a643b5b6d5581999d6e3ea635338b6a3e607f3c38bb5995",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-long_input-2.log",
+      "sha256": "4563601ee5f0c7031c72b16bc857f6a47fb10cf5b2605fc88ba1770bfb953a60",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-long_input-3.log",
+      "sha256": "0b0cfdde39c013f980442a4c34ddec2511b3cc543b270f9b7c1372a8fcac3222",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-long_output-1.log",
+      "sha256": "f47a5366b832f677e181dba7b866e8270127c465eedd446f39ceb16939b9a630",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-long_output-2.log",
+      "sha256": "fd01f371069e882e85ef72e05b36421a64fd419ce51dd7d8dc91467897da5d4f",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-long_output-3.log",
+      "sha256": "6d34a280c7799e0504d59ce05bed20ab158ff83a57b36c2e51d1320111e455ac",
+      "parallel": 1,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 1",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-parallel_2-1.log",
+      "sha256": "7d7f6ef3d0b8e6bb5d5d0b9a11d97895bd7653a2741baaf5150e6f2e28fdd4b0",
+      "parallel": 2,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 2",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-parallel_2-2.log",
+      "sha256": "e035c5a84ff9a051aabb2e30cc57552e5de89fe3696bfc85656586011e94bf17",
+      "parallel": 2,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 2",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-parallel_2-3.log",
+      "sha256": "bb735177e5f536ec300dce9520251b40e0845d6fd3eb0b7165582974cb02a5d3",
+      "parallel": 2,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 2",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-parallel_3-1.log",
+      "sha256": "424ba93fb1db13811889053e6214d2fd14a7c54f56f1a91a1fbb08680bb39ad7",
+      "parallel": 3,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 3",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-parallel_3-2.log",
+      "sha256": "00e8b7bcd4eee1923508f0529ff9dd19f0330ba2bde47ba5d0fc235a8374c64c",
+      "parallel": 3,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 3",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "llama-q8_0-parallel_3-3.log",
+      "sha256": "ad6e34a8a563e35d192bcb2984bf8801133b3f3d9464ccfef02dca9af84af172",
+      "parallel": 3,
+      "evidence": [
+        "system info: n_threads = 6, n_threads_batch = 6, total_threads = 20",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "llama_context: n_seq_max     = 3",
+        "llama_context: n_ctx_seq     = 4096",
+        "llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized"
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-baseline-1.log",
+      "sha256": "d4f7e8ce49eb9047a999221880895525f7e2978d549d47250ab09056d6620f86",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:06:31.912+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-baseline-2.log",
+      "sha256": "44bc21ef9258c1185b7287e320966ef32734c699f25c24d2a2cea9fdf9ecc102",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:06:40.118+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-baseline-3.log",
+      "sha256": "dfc53d9bc8f9e781a9969593ad35f60b7849f215c055bca629103a2588ae5672",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:06:48.223+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-cache-1.log",
+      "sha256": "7aecd5c115d2019a646188c4766df8fdb45cd23e24122e40fa7de051547e1f0f",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:10:05.555+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-cache-2.log",
+      "sha256": "1fef399b574d40c0ec199e5d5a5e633788c39988c67a4130c13718dcb8d70e1d",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:10:43.798+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-cache-3.log",
+      "sha256": "0fe4d3b560f3efbb4fc513ae5324f73547ab03eb7caeaf4f521bbf27e06ab275",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:11:21.815+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-long_input-1.log",
+      "sha256": "21fbdf26e710898aed9800c7a9962f882e2fd36f84c42a76d83bcda2617bcf2d",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:06:56.191+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-long_input-2.log",
+      "sha256": "96c3bb5670cd24c000fc6a3a6a662890dbbf89f5b179bea22d4db0c499a12840",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:07:27.817+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-long_input-3.log",
+      "sha256": "38cb0a119c416dfbe835470afb9149820dfbf1d4f218d873d8efd8f519eb21ca",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:07:59.165+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-long_output-1.log",
+      "sha256": "adc04657271383db22fc5cb0190396255621873f83414eb61b143b5ca1d95f60",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:08:29.724+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-long_output-2.log",
+      "sha256": "b9e12d9fb0d92e7706c300b8641f598ffdb04c70d3f5fc3f2ed789145debc9fd",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:08:42.764+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-long_output-3.log",
+      "sha256": "ee61c7558d23beb8f8824dfac477c6d8dac93a125d33f297e5ee922ad8767010",
+      "parallel": 1,
+      "evidence": [
+        "time=2026-12-09T19:08:55.567+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:4096 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-parallel_2-1.log",
+      "sha256": "4d5082c9c04d8974f48f7849c7f687427e551acc0a65afa5ea5070a5d5261944",
+      "parallel": 2,
+      "evidence": [
+        "time=2026-12-09T19:09:09.022+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:2 BatchSize:512 FlashAttention:Disabled KvSize:8192 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-parallel_2-2.log",
+      "sha256": "cb5e64bbe6cfeae6f797267ecda9e1a7a9772818022330f505fe1d56747de4eb",
+      "parallel": 2,
+      "evidence": [
+        "time=2026-12-09T19:09:17.024+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:2 BatchSize:512 FlashAttention:Disabled KvSize:8192 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-parallel_2-3.log",
+      "sha256": "5f2618de570319da16a654f734f7caf3d9cb1063d16804b5eebfe8df8b750d7e",
+      "parallel": 2,
+      "evidence": [
+        "time=2026-12-09T19:09:25.543+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:2 BatchSize:512 FlashAttention:Disabled KvSize:8192 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-parallel_3-1.log",
+      "sha256": "11b62a7d36019f9e84e7fbf5f70355514a09858b9e18b687bce8953d8d62bf24",
+      "parallel": 3,
+      "evidence": [
+        "time=2026-12-09T19:09:33.546+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:3 BatchSize:512 FlashAttention:Disabled KvSize:12288 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-parallel_3-2.log",
+      "sha256": "557981878914f11a11a53fb009a473becf9b7e03ff785b21da89de735e54335c",
+      "parallel": 3,
+      "evidence": [
+        "time=2026-12-09T19:09:44.237+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:3 BatchSize:512 FlashAttention:Disabled KvSize:12288 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    },
+    {
+      "log": "ollama-q4_k_m-parallel_3-3.log",
+      "sha256": "1d70ecfc7e39b45733d9d97160b76bcf2ab42b71a692a537a8ef7b0c98c8f170",
+      "parallel": 3,
+      "evidence": [
+        "time=2026-12-09T19:09:54.822+03:00 level=INFO source=runner.go:895 msg=load request=\"{Operation:commit LoraPath:[] Parallel:3 BatchSize:512 FlashAttention:Disabled KvSize:12288 KvCacheType:f16 NumThreads:6 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}\""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "model_repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "llama_tag": "b7332",
+  "ollama_tag": "v0.13.5",
+  "threads": 6,
+  "context_per_slot": 4096,
+  "batch_size": 512,
+  "repeats": 3,
+  "short_tokens": 100,
+  "long_tokens": 3072,
+  "temperature": 0,
+  "seed": 42,
+  "timeout_seconds": 900,
+  "rss_interval_seconds": 0.02
+}

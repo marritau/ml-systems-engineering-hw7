@@ -1,0 +1,9 @@
+.runtime/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+results/*/logs/
+results/20261209T024914Z/
+results/20261209T024959Z/

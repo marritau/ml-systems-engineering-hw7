@@ -1,0 +1,28 @@
+[
+  {
+    "path": "downloads/llama-b7332-bin-win-cpu-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b7332/llama-b7332-bin-win-cpu-x64.zip",
+    "sha256": "d76c60f93addd61c7bec4ccdf706cf7cf1799c275791ced85fe4df24348e01df",
+    "extract_to": "llama",
+    "tag": "b7332"
+  },
+  {
+    "path": "downloads/ollama-windows-amd64.zip",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.13.5/ollama-windows-amd64.zip",
+    "sha256": "086ca4e303ab44b232246f5d268e3b4f05e5d91856e4ac645c3e2f8268ea20a8",
+    "extract_to": "ollama",
+    "tag": "v0.13.5"
+  },
+  {
+    "path": "models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67"
+  },
+  {
+    "path": "models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "sha256": "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67"
+  }
+]
